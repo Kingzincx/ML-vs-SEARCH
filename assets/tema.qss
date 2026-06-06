@@ -1,0 +1,62 @@
+QWidget {
+  font-family: "Segoe UI";
+  font-size: 12px;
+}
+
+QMainWindow {
+  background: #f7f5f2;
+}
+
+QPushButton {
+  background: #1f6f8b;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+QPushButton:hover {
+  background: #1a5e77;
+}
+
+QPushButton:disabled {
+  background: #9aa5aa;
+}
+
+QLabel {
+  color: #1d1d1d;
+}
+
+QTextEdit {
+  background: #ffffff;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+}
+
+QTableWidget {
+  background: #ffffff;
+  gridline-color: #dcdcdc;
+  border: 1px solid #cfcfcf;
+}
+
+QHeaderView::section {
+  background: #ece7e1;
+  padding: 4px;
+  border: 1px solid #d4cfc9;
+}
+
+QTabWidget::pane {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #ffffff;
+}
+
+QTabBar::tab {
+  background: #ece7e1;
+  padding: 6px 10px;
+  border: 1px solid #d4cfc9;
+}
+
+QTabBar::tab:selected {
+  background: #ffffff;
+}
